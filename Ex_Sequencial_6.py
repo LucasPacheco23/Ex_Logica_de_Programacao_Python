@@ -1,0 +1,5 @@
+r = float(input("Digite o valor do raio do circulo: "))
+
+area = 3.14159 * (r ** 2)
+
+print(f"Area = {area:.3f}")

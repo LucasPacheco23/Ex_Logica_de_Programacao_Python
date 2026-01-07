@@ -1,0 +1,73 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+############################
+# Ambientes virtuais
+############################
+.env
+.venv
+env/
+venv/
+ENV/
+
+############################
+# Distribuição / build
+############################
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+############################
+# Logs e caches
+############################
+*.log
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.mypy_cache/
+.pyre/
+.pytype/
+
+############################
+# Testes
+############################
+.tox/
+.nox/
+
+############################
+# Jupyter Notebook
+############################
+.ipynb_checkpoints/
+
+############################
+# IDEs
+############################
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+############################
+# Sistema Operacional
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Outros
+############################
+*.sqlite3
+*.db
+*.swp
+*.bak
+*.tmp
